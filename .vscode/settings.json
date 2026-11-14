@@ -115,7 +115,11 @@
     "Ejercicios": "test",
     "Trabajo_Final": "project",
     "aeropuerto": "src",
-    "diagrama": "context"
+    "diagrama": "context",
+    "Juann_Ciro": "project",
+    "Prueba1": "test",
+    "Proyecto_Prueba": "temp",
+    "Dispositivos": "mobile"
   },
 
   "material-icon-theme.files.associations": {
@@ -150,6 +154,7 @@
     "Clase_27.md": "changelog",
     "Clase_28.md": "changelog",
     "Clase_29.md": "changelog",
-    "Clase_30.md": "changelog"
+    "Clase_30.md": "changelog",
+    "Clase_31.md": "changelog",
   }
 }
